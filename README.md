@@ -39,9 +39,6 @@ make raylib          # raylib >= 5.0 gerekir
 Oklar = D-pad · Enter/Space = Çarpı · Backspace/Del = Kare · Tab/M = Üçgen · B/N = Daire · Q/E = L1/R1 · S/W (ya da PgDn/PgUp) = L2/R2 · Z/X = L3/R3 (yakınlaş/uzaklaş) · Esc/F1 = Options (menü) · P = Touchpad (inşaat ⇄ simülasyon) · A/D, R/F = kamera döndür · I/J/K/L = kamera kaydır.
 Fare: hareket = imleç, sol tık = koy, sağ tık sürükle = kamera, tekerlek = yakınlık.
 
-## Doğrulanan / doğrulanmayan
-Doğrulanan (bu ortamda): çekirdek (ASan/UBSan, şehir performansı), arayüz (sentetik girdi + ekran görüntüleri), yazılım render.
-**Doğrulanmayan:** SDL/raylib arka uçları gerçek kütüphanelerle çalıştırılmadı (yalnızca sahte başlıkla derleme), **hiçbir şey PS4'te denenmedi ve `.pkg` derlenmedi** (ayrıntı: `ps4/README_PS4.md`).
 
 ## Ölçülenler (masaüstü, tek çekirdek)
 - 20 katlı kule, 7.7 bin eleman: ~3.5 ms/adım (60 Hz bütçesi 16.7 ms).
