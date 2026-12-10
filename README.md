@@ -2,14 +2,16 @@
 
 3B inşaat sandbox'ı + deprem dayanıklılık simülasyonu. Fizik **kafes (XPBD) modeli**; kırılma rastgele, sıra-bağımlı ve yorulmalı; deprem **Sismik Ajan** tarafından üretilir. Bina ya da bir **şehir** kur, insan sayısını kat kat ayarla, Mw 4.5–8.5 arası dayanıklılık testi koştur.
 
-## Yenilikler (tek dosyalı sürüme göre)
-- **8 kat sınırı kalktı**: 30×30 hücre × **30 kat** (hücre 3 m → 90 m yükseklik). 20 katlı kule şablonu var.
+<img width="1402" height="858" alt="image" src="https://github.com/user-attachments/assets/c0fd82dc-d873-47fb-b367-b9bbb2bd54f9" />
+
+
+- **8 kat sınırı kalktı**: 30×30 hücre × **30 kat** 20 katlı kule şablonu var.
 - **Her kata insan sayısı**: `İnsan` aracı; oda başına ayarla, **Üçgen** ile o katın bağlı tüm odalarına uygula. Sağ panel seçili binanın kat başına insanını gösterir. İnsanlar yapıya 75 kg/kişi yük ekler ve deprem sonrası **tahmini ölü/yaralı** hesaplanır.
 - **Şehir**: Menü → Şehir kur (3×3 / 4×4 / 5×5 parsel; karma eski şehir: çerçeve, perdeli, çelik, ahşap, tuğla, yumuşak kat). Bina başına durum listesi, şehir geneli çöken/hasarlı bina ve can kaybı.
 - **10 malzeme**: Ahşap, Betonarme C25, Çelik S275, Tuğla, CLT, Yüksek dayanımlı beton C50, Çelik S355, Taş (kâgir), Bambu, Hafif çelik (LSF) + tahmini maliyet.
 - **Zemin sınıfı** (ZA–ZD): genlik ve baskın frekans değişir (yumuşak zeminde uzun periyot, yüksek binayı zorlar).
 - **DualShock 4 öncelikli** kontrol; tüm işlevler kumandayla erişilebilir (konsolda klavye yok).
-- **PS4**: `ps4/README_PS4.md`.
+- **PS4**
 
 ## Yapı
 ```
